@@ -9,4 +9,4 @@ CREATE TABLE categories (
     cree_le DATETIME NOT NULL DEFAULT CURRENT_TIMESTAMP
 );
 
-Describes categories;
+/*Describes categories;*/
