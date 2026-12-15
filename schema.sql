@@ -5,8 +5,12 @@ USE skillnest;
 CREATE TABLE categories (
     id INT PRIMARY KEY AUTO_INCREMENT,
     nom VARCHAR(100) NOT NULL UNIQUE,
-    description TEXT NULL,
+    description TEXT NOT NULL,
     cree_le DATETIME NOT NULL DEFAULT CURRENT_TIMESTAMP
 );
 
-/*Describes categories;*/
+CREATE TABLE courses (
+    
+)
+
+DESCRIBE categories;
