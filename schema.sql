@@ -1,5 +1,7 @@
 DROP DATABASE IF EXISTS skillnest;
+
 CREATE DATABASE skillnest CHARACTER SET utf8mb4 COLLATE utf8mb4_unicode_ci;
+
 USE skillnest;
 
 CREATE TABLE categories (
@@ -21,7 +23,19 @@ CREATE TABLE courses (
     note DECIMAL(2,1) NULL,
     inscrits INT NOT NULL DEFAULT 0,
     etat ENUM('publie','brouillon') NOT NULL DEFAULT 'brouillon',
-    publie_le DATE NULL
+    publie_le DATE NULL,
+    categorie_id INT NOT NULL,
+
+    CONSTRAINT check_courses_duree CHECK (duree > 0),
+    CONSTRAINT check_courses_prix CHECK ( prix >= 0),
+    CONSTRAINT check_courses_note CHECK ( note IS NULL OR (note >= 0 AND note <= 5)),
+    CONSTRAINT check_courses_inscrits CHECK (inscrits >= 0),
+
+    CONSTRAINT fk_courses_categorie
+        FOREIGN KEY (categorie_id) REFERENCES categories(id)
+        ON DELETE RESTRICT
+        ON UPDATE CASCADE
 );
 
 DESCRIBE categories;
+DESCRIBE courses;
