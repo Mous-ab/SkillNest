@@ -7,14 +7,14 @@ USE skillnest;
 CREATE TABLE categories (
     id INT PRIMARY KEY AUTO_INCREMENT,
     nom VARCHAR(100) NOT NULL UNIQUE,
-    description TEXT NOT NULL,
+    description TEXT NULL,
     cree_le DATETIME NOT NULL DEFAULT CURRENT_TIMESTAMP
 );
 
 CREATE TABLE courses (
     id INT PRIMARY KEY AUTO_INCREMENT,
     titre VARCHAR(50) NOT NULL,
-    description TEXT NOT NULL,
+    description TEXT NULL,
     formateur VARCHAR(50) NOT NULL,
     niveau ENUM('debutant', 'intermediaire', 'avance') NOT NULL,
     langue ENUM('fr','ar','en') NOT NULL DEFAULT 'fr',
@@ -37,5 +37,7 @@ CREATE TABLE courses (
         ON UPDATE CASCADE
 );
 
+SHOW TABLES;
+SELECT * FROM categories;
 DESCRIBE categories;
 DESCRIBE courses;

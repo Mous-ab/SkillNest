@@ -1,7 +1,6 @@
 USE skillnest;
 
 -- les Categories
-
 INSERT IGNORE INTO categories (nom, description) VALUES
 ('Développement Web', 'HTML, CSS, JavaScript, frameworks front et back'),
 ('Data', 'Analyse, base de données, Python, machine learning'),
@@ -10,9 +9,7 @@ INSERT IGNORE INTO categories (nom, description) VALUES
 ('Langues', 'Français, arabe, anglais'),
 ('Bureautique', 'Excel, Word, PowerPoint');
 
-
 -- Les Cours
-
 INSERT INTO courses (titre, description, formateur, niveau, langue, duree, prix, note, inscrits, etat, publie_le, categorie_id) VALUES
 
 -- Web Developemment
@@ -44,11 +41,11 @@ INSERT INTO courses (titre, description, formateur, niveau, langue, duree, prix,
 
 -- Langues (3 cours)
 ('Français pour débutants', 'Bases du français', 'Fatima Zahra', 'debutant', 'fr', 30, 0, 4.5, 100, 'publie', '2026-02-01', 5),
-('Arabe : lecture et écriture', 'Apprendre l\arabe pas à pas', 'Fatima Zahra', 'debutant', 'ar', 25, 80.00, 4.3, 60, 'publie', '2026-03-20', 5),
+('Arabe : lecture et écriture', 'Apprendre l''arabe pas à pas', 'Fatima Zahra', 'debutant', 'ar', 25, 80.00, 4.3, 60, 'publie', '2026-03-20', 5),
 ('Anglais des affaires', 'Business English', 'Fatima Zahra', 'avance', 'en', 35, 300.00, 4.8, 45, 'publie', '2026-05-15', 5),
 
 -- Bureautique (3 cours)
-('Excel : tableaux et formules', 'Les bases d\Excel', 'Hassan Moutaoukil', 'debutant', 'fr', 15, 100.00, 4.0, 95, 'publie', '2026-01-10', 6),
+('Excel : tableaux et formules', 'Les bases d''Excel', 'Hassan Moutaoukil', 'debutant', 'fr', 15, 100.00, 4.0, 95, 'publie', '2026-01-10', 6),
 ('Excel avancé : TCD et macros', 'Tableaux croisés dynamiques et VBA', 'Hassan Moutaoukil', 'avance', 'fr', 25, 250.00, 4.6, 40, 'publie', '2026-04-25', 6),
 ('PowerPoint professionnel', 'Présentations impactantes', 'Hassan Moutaoukil', 'intermediaire', 'fr', 12, 0, NULL, 15, 'brouillon', NULL, 6);
 

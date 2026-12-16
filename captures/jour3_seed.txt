@@ -1,0 +1,11 @@
+mysql: [Warning] Using a password on the command line interface can be insecure.
++----------+
+| COUNT(*) |
++----------+
+|        6 |
++----------+
++----------+
+| COUNT(*) |
++----------+
+|       25 |
++----------+
