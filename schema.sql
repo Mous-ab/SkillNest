@@ -37,7 +37,5 @@ CREATE TABLE courses (
         ON UPDATE CASCADE
 );
 
-SHOW TABLES;
-SELECT * FROM categories;
 DESCRIBE categories;
 DESCRIBE courses;

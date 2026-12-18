@@ -1,7 +1,7 @@
 USE skillnest;
 
 -- les Categories
-INSERT IGNORE INTO categories (nom, description) VALUES
+INSERT INTO categories (nom, description) VALUES
 ('Développement Web', 'HTML, CSS, JavaScript, frameworks front et back'),
 ('Data', 'Analyse, base de données, Python, machine learning'),
 ('Design', 'UI, UX, graphisme, outils de maquette'),
