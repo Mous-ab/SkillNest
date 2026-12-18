@@ -1,0 +1,32 @@
+mysql: [Warning] Using a password on the command line interface can be insecure.
++---------------------+
+| Tables_in_skillnest |
++---------------------+
+| categories          |
+| courses             |
++---------------------+
++-------------+--------------+------+-----+-------------------+-------------------+
+| Field       | Type         | Null | Key | Default           | Extra             |
++-------------+--------------+------+-----+-------------------+-------------------+
+| id          | int          | NO   | PRI | NULL              | auto_increment    |
+| nom         | varchar(100) | NO   | UNI | NULL              |                   |
+| description | text         | YES  |     | NULL              |                   |
+| cree_le     | datetime     | NO   |     | CURRENT_TIMESTAMP | DEFAULT_GENERATED |
++-------------+--------------+------+-----+-------------------+-------------------+
++--------------+-------------------------------------------+------+-----+-----------+----------------+
+| Field        | Type                                      | Null | Key | Default   | Extra          |
++--------------+-------------------------------------------+------+-----+-----------+----------------+
+| id           | int                                       | NO   | PRI | NULL      | auto_increment |
+| titre        | varchar(50)                               | NO   |     | NULL      |                |
+| description  | varchar(255)                              | NO   |     | NULL      |                |
+| formateur    | varchar(50)                               | NO   |     | NULL      |                |
+| niveau       | enum('debutant','intermediaire','avance') | NO   |     | NULL      |                |
+| langue       | enum('fr','ar','en')                      | NO   |     | fr        |                |
+| duree        | int                                       | NO   |     | NULL      |                |
+| prix         | decimal(8,2)                              | NO   |     | 0.00      |                |
+| note         | decimal(2,1)                              | YES  |     | NULL      |                |
+| inscrits     | int                                       | NO   |     | 0         |                |
+| etat         | enum('publie','brouillon')                | NO   |     | brouillon |                |
+| publie_le    | date                                      | YES  |     | NULL      |                |
+| categorie_id | int                                       | NO   | MUL | NULL      |                |
++--------------+-------------------------------------------+------+-----+-----------+----------------+

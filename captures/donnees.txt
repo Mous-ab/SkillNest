@@ -1,0 +1,30 @@
+mysql: [Warning] Using a password on the command line interface can be insecure.
++---------------+
+| nb_categories |
++---------------+
+|             1 |
++---------------+
++------------+
+| nb_courses |
++------------+
+|          1 |
++------------+
++---------------+----+
+| niveau        | nb |
++---------------+----+
+| debutant      | 11 |
+| intermediaire |  8 |
+| avance        |  6 |
++---------------+----+
++-------------------+-------+
+| formateur         | total |
++-------------------+-------+
+| Amine Benali      |   401 |
+| Karim Tazi        |   315 |
+| Omar Chraibi      |   255 |
+| Fatima Zahra      |   205 |
+| Nadia Berrada     |   185 |
+| Sara El Idrissi   |   150 |
+| Hassan Moutaoukil |   150 |
+| Youssef Alami     |   130 |
++-------------------+-------+

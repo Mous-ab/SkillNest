@@ -1,0 +1,222 @@
++----+------------------------------------+----------------------------------------+-------------------+---------------+--------+-------+--------+------+----------+-----------+------------+--------------+
+| id | titre                              | description                            | formateur         | niveau        | langue | duree | prix   | note | inscrits | etat      | publie_le  | categorie_id |
++----+------------------------------------+----------------------------------------+-------------------+---------------+--------+-------+--------+------+----------+-----------+------------+--------------+
+|  1 | HTML5 et CSS3 pour débutants       | Créer ses premières pages web          | Amine Benali      | debutant      | fr     |    20 |   0.00 |  4.5 |      120 | publie    | 2026-01-15 |            1 |
+|  2 | JavaScript moderne ES6+            | Les bases solides de JavaScript        | Amine Benali      | intermediaire | fr     |    35 | 250.00 |  4.8 |      201 | publie    | 2026-02-10 |            1 |
+|  3 | JavaScript avancé : async et API   | Promesses, fetch, async/await          | Amine Benali      | avance        | fr     |    40 | 350.00 |  4.7 |       80 | publie    | 2026-03-05 |            1 |
+|  4 | React pour débutants               | Composants et état                     | Sara El Idrissi   | debutant      | fr     |    25 | 200.00 | NULL |       45 | brouillon | NULL       |            1 |
+|  5 | Node.js et Express                 | Construire une API REST                | Sara El Idrissi   | intermediaire | en     |    30 | 280.00 |  4.6 |       60 | publie    | 2026-04-20 |            1 |
+|  6 | Développement Web en arabe         | Initiation au web en arabe             | Youssef Alami     | debutant      | ar     |    15 |   0.00 |  4.2 |       90 | publie    | 2026-05-01 |            1 |
+|  7 | Python pour la Data                | Bases de Python appliquées à la data   | Karim Tazi        | debutant      | fr     |    30 | 180.00 |  4.4 |      150 | publie    | 2026-01-25 |            2 |
+|  8 | SQL : requêtes avancées            | Jointures, sous-requêtes, index        | Karim Tazi        | intermediaire | fr     |    25 | 220.00 |  4.9 |      110 | publie    | 2026-02-18 |            2 |
+|  9 | Machine Learning avec scikit-learn | Premiers modèles supervisés            | Karim Tazi        | avance        | en     |    45 | 400.00 |  4.5 |       55 | publie    | 2026-03-15 |            2 |
+| 10 | Pandas et visualisation            | Manipuler et visualiser ses données    | Nadia Berrada     | intermediaire | fr     |    20 | 150.00 | NULL |       30 | brouillon | NULL       |            2 |
+| 11 | Data Analysis en arabe             | Analyse de données en arabe            | Youssef Alami     | debutant      | ar     |    18 | 100.00 |  4.0 |       40 | publie    | 2026-04-10 |            2 |
+| 12 | UI Design avec Figma               | Maquetter une interface                | Nadia Berrada     | debutant      | fr     |    15 | 120.00 |  4.3 |       70 | publie    | 2026-01-30 |            3 |
+| 13 | UX Research                        | Comprendre les utilisateurs            | Nadia Berrada     | intermediaire | fr     |    20 |   0.00 |  4.6 |       50 | publie    | 2026-02-25 |            3 |
+| 14 | Photoshop pour débutants           | Retouche et création graphique         | Sara El Idrissi   | debutant      | fr     |    12 |  90.00 | NULL |       25 | brouillon | NULL       |            3 |
+| 15 | Design System avancé               | Construire un design system            | Nadia Berrada     | avance        | en     |    28 | 320.00 |  4.7 |       35 | publie    | 2026-05-05 |            3 |
+| 16 | SEO pour débutants                 | Optimiser son site pour Google         | Omar Chraibi      | debutant      | fr     |    10 |   0.00 |  4.1 |      130 | publie    | 2026-01-20 |            4 |
+| 17 | Marketing sur les réseaux sociaux  | Stratégie de contenu                   | Omar Chraibi      | intermediaire | fr     |    15 | 104.00 |  4.2 |       85 | publie    | 2026-03-10 |            4 |
+| 18 | Publicité en ligne (Google Ads)    | Créer et optimiser des campagnes       | Omar Chraibi      | avance        | fr     |    20 | 208.00 |  4.4 |       40 | publie    | 2026-04-15 |            4 |
+| 19 | Digital Marketing en anglais       | Marketing digital en anglais           | Sara El Idrissi   | intermediaire | en     |    22 | 160.00 | NULL |       20 | brouillon | NULL       |            4 |
+| 20 | Français pour débutants            | Bases du français                      | Fatima Zahra      | debutant      | fr     |    30 |   0.00 |  4.5 |      100 | publie    | 2026-02-01 |            5 |
+| 21 | Arabe : lecture et écriture        | Apprendre l'arabe pas à pas            | Fatima Zahra      | debutant      | ar     |    25 |  80.00 |  4.3 |       60 | publie    | 2026-03-20 |            5 |
+| 22 | Anglais des affaires               | Business English                       | Fatima Zahra      | avance        | en     |    35 | 300.00 |  4.8 |       45 | publie    | 2026-05-15 |            5 |
+| 23 | Excel : tableaux et formules       | Les bases d'Excel                      | Hassan Moutaoukil | debutant      | fr     |    15 | 100.00 |  4.0 |       95 | publie    | 2026-01-10 |            6 |
+| 24 | Excel avancé : TCD et macros       | Tableaux croisés dynamiques et VBA     | Hassan Moutaoukil | avance        | fr     |    25 | 250.00 |  4.6 |       40 | publie    | 2026-04-25 |            6 |
+| 25 | PowerPoint professionnel           | Présentations impactantes              | Hassan Moutaoukil | intermediaire | fr     |    12 |   0.00 | NULL |       15 | brouillon | NULL       |            6 |
++----+------------------------------------+----------------------------------------+-------------------+---------------+--------+-------+--------+------+----------+-----------+------------+--------------+
++------------------------------------+-------------------+--------+
+| titre                              | formateur         | prix   |
++------------------------------------+-------------------+--------+
+| HTML5 et CSS3 pour débutants       | Amine Benali      |   0.00 |
+| JavaScript moderne ES6+            | Amine Benali      | 250.00 |
+| JavaScript avancé : async et API   | Amine Benali      | 350.00 |
+| React pour débutants               | Sara El Idrissi   | 200.00 |
+| Node.js et Express                 | Sara El Idrissi   | 280.00 |
+| Développement Web en arabe         | Youssef Alami     |   0.00 |
+| Python pour la Data                | Karim Tazi        | 180.00 |
+| SQL : requêtes avancées            | Karim Tazi        | 220.00 |
+| Machine Learning avec scikit-learn | Karim Tazi        | 400.00 |
+| Pandas et visualisation            | Nadia Berrada     | 150.00 |
+| Data Analysis en arabe             | Youssef Alami     | 100.00 |
+| UI Design avec Figma               | Nadia Berrada     | 120.00 |
+| UX Research                        | Nadia Berrada     |   0.00 |
+| Photoshop pour débutants           | Sara El Idrissi   |  90.00 |
+| Design System avancé               | Nadia Berrada     | 320.00 |
+| SEO pour débutants                 | Omar Chraibi      |   0.00 |
+| Marketing sur les réseaux sociaux  | Omar Chraibi      | 104.00 |
+| Publicité en ligne (Google Ads)    | Omar Chraibi      | 208.00 |
+| Digital Marketing en anglais       | Sara El Idrissi   | 160.00 |
+| Français pour débutants            | Fatima Zahra      |   0.00 |
+| Arabe : lecture et écriture        | Fatima Zahra      |  80.00 |
+| Anglais des affaires               | Fatima Zahra      | 300.00 |
+| Excel : tableaux et formules       | Hassan Moutaoukil | 100.00 |
+| Excel avancé : TCD et macros       | Hassan Moutaoukil | 250.00 |
+| PowerPoint professionnel           | Hassan Moutaoukil |   0.00 |
++------------------------------------+-------------------+--------+
++------------------------------------+-------------------+--------+--------+
+| titre                              | formateur         | prix   | etat   |
++------------------------------------+-------------------+--------+--------+
+| HTML5 et CSS3 pour débutants       | Amine Benali      |   0.00 | publie |
+| JavaScript moderne ES6+            | Amine Benali      | 250.00 | publie |
+| JavaScript avancé : async et API   | Amine Benali      | 350.00 | publie |
+| Node.js et Express                 | Sara El Idrissi   | 280.00 | publie |
+| Développement Web en arabe         | Youssef Alami     |   0.00 | publie |
+| Python pour la Data                | Karim Tazi        | 180.00 | publie |
+| SQL : requêtes avancées            | Karim Tazi        | 220.00 | publie |
+| Machine Learning avec scikit-learn | Karim Tazi        | 400.00 | publie |
+| Data Analysis en arabe             | Youssef Alami     | 100.00 | publie |
+| UI Design avec Figma               | Nadia Berrada     | 120.00 | publie |
+| UX Research                        | Nadia Berrada     |   0.00 | publie |
+| Design System avancé               | Nadia Berrada     | 320.00 | publie |
+| SEO pour débutants                 | Omar Chraibi      |   0.00 | publie |
+| Marketing sur les réseaux sociaux  | Omar Chraibi      | 104.00 | publie |
+| Publicité en ligne (Google Ads)    | Omar Chraibi      | 208.00 | publie |
+| Français pour débutants            | Fatima Zahra      |   0.00 | publie |
+| Arabe : lecture et écriture        | Fatima Zahra      |  80.00 | publie |
+| Anglais des affaires               | Fatima Zahra      | 300.00 | publie |
+| Excel : tableaux et formules       | Hassan Moutaoukil | 100.00 | publie |
+| Excel avancé : TCD et macros       | Hassan Moutaoukil | 250.00 | publie |
++------------------------------------+-------------------+--------+--------+
++-------------------------------+-------------------+------+
+| titre                         | formateur         | prix |
++-------------------------------+-------------------+------+
+| HTML5 et CSS3 pour débutants  | Amine Benali      | 0.00 |
+| Développement Web en arabe    | Youssef Alami     | 0.00 |
+| UX Research                   | Nadia Berrada     | 0.00 |
+| SEO pour débutants            | Omar Chraibi      | 0.00 |
+| Français pour débutants       | Fatima Zahra      | 0.00 |
+| PowerPoint professionnel      | Hassan Moutaoukil | 0.00 |
++-------------------------------+-------------------+------+
++-------------------------------+-------------------+----------+--------+
+| titre                         | formateur         | niveau   | langue |
++-------------------------------+-------------------+----------+--------+
+| HTML5 et CSS3 pour débutants  | Amine Benali      | debutant | fr     |
+| React pour débutants          | Sara El Idrissi   | debutant | fr     |
+| Python pour la Data           | Karim Tazi        | debutant | fr     |
+| UI Design avec Figma          | Nadia Berrada     | debutant | fr     |
+| Photoshop pour débutants      | Sara El Idrissi   | debutant | fr     |
+| SEO pour débutants            | Omar Chraibi      | debutant | fr     |
+| Français pour débutants       | Fatima Zahra      | debutant | fr     |
+| Excel : tableaux et formules  | Hassan Moutaoukil | debutant | fr     |
++-------------------------------+-------------------+----------+--------+
++------------------------------------+-------------------+--------+
+| titre                              | formateur         | prix   |
++------------------------------------+-------------------+--------+
+| JavaScript moderne ES6+            | Amine Benali      | 250.00 |
+| React pour débutants               | Sara El Idrissi   | 200.00 |
+| Node.js et Express                 | Sara El Idrissi   | 280.00 |
+| Python pour la Data                | Karim Tazi        | 180.00 |
+| SQL : requêtes avancées            | Karim Tazi        | 220.00 |
+| Pandas et visualisation            | Nadia Berrada     | 150.00 |
+| Data Analysis en arabe             | Youssef Alami     | 100.00 |
+| UI Design avec Figma               | Nadia Berrada     | 120.00 |
+| Marketing sur les réseaux sociaux  | Omar Chraibi      | 104.00 |
+| Publicité en ligne (Google Ads)    | Omar Chraibi      | 208.00 |
+| Digital Marketing en anglais       | Sara El Idrissi   | 160.00 |
+| Anglais des affaires               | Fatima Zahra      | 300.00 |
+| Excel : tableaux et formules       | Hassan Moutaoukil | 100.00 |
+| Excel avancé : TCD et macros       | Hassan Moutaoukil | 250.00 |
++------------------------------------+-------------------+--------+
++-----------------------------------+--------------+--------+
+| titre                             | formateur    | prix   |
++-----------------------------------+--------------+--------+
+| JavaScript moderne ES6+           | Amine Benali | 250.00 |
+| JavaScript avancé : async et API  | Amine Benali | 350.00 |
++-----------------------------------+--------------+--------+
++------------------------------------+-----------------+--------+
+| titre                              | formateur       | langue |
++------------------------------------+-----------------+--------+
+| Node.js et Express                 | Sara El Idrissi | en     |
+| Développement Web en arabe         | Youssef Alami   | ar     |
+| Machine Learning avec scikit-learn | Karim Tazi      | en     |
+| Data Analysis en arabe             | Youssef Alami   | ar     |
+| Design System avancé               | Nadia Berrada   | en     |
+| Digital Marketing en anglais       | Sara El Idrissi | en     |
+| Arabe : lecture et écriture        | Fatima Zahra    | ar     |
+| Anglais des affaires               | Fatima Zahra    | en     |
++------------------------------------+-----------------+--------+
++------------------------------------+------------+
+| titre                              | publie_le  |
++------------------------------------+------------+
+| Anglais des affaires               | 2026-05-15 |
+| Design System avancé               | 2026-05-05 |
+| Développement Web en arabe         | 2026-05-01 |
+| Excel avancé : TCD et macros       | 2026-04-25 |
+| Node.js et Express                 | 2026-04-20 |
+| Publicité en ligne (Google Ads)    | 2026-04-15 |
+| Data Analysis en arabe             | 2026-04-10 |
+| Arabe : lecture et écriture        | 2026-03-20 |
+| Machine Learning avec scikit-learn | 2026-03-15 |
+| Marketing sur les réseaux sociaux  | 2026-03-10 |
+| JavaScript avancé : async et API   | 2026-03-05 |
+| UX Research                        | 2026-02-25 |
+| SQL : requêtes avancées            | 2026-02-18 |
+| JavaScript moderne ES6+            | 2026-02-10 |
+| Français pour débutants            | 2026-02-01 |
+| UI Design avec Figma               | 2026-01-30 |
+| Python pour la Data                | 2026-01-25 |
+| SEO pour débutants                 | 2026-01-20 |
+| HTML5 et CSS3 pour débutants       | 2026-01-15 |
+| Excel : tableaux et formules       | 2026-01-10 |
++------------------------------------+------------+
++-----------------------------------+------+
+| titre                             | note |
++-----------------------------------+------+
+| SQL : requêtes avancées           |  4.9 |
+| JavaScript moderne ES6+           |  4.8 |
+| Anglais des affaires              |  4.8 |
+| Design System avancé              |  4.7 |
+| JavaScript avancé : async et API  |  4.7 |
++-----------------------------------+------+
++-------------------+
+| formateur         |
++-------------------+
+| Amine Benali      |
+| Sara El Idrissi   |
+| Youssef Alami     |
+| Karim Tazi        |
+| Nadia Berrada     |
+| Omar Chraibi      |
+| Fatima Zahra      |
+| Hassan Moutaoukil |
++-------------------+
++------------------------------+-------------------+------+
+| titre                        | formateur         | note |
++------------------------------+-------------------+------+
+| React pour débutants         | Sara El Idrissi   | NULL |
+| Pandas et visualisation      | Nadia Berrada     | NULL |
+| Photoshop pour débutants     | Sara El Idrissi   | NULL |
+| Digital Marketing en anglais | Sara El Idrissi   | NULL |
+| PowerPoint professionnel     | Hassan Moutaoukil | NULL |
++------------------------------+-------------------+------+
++---------------+----------+
+| niveau        | nb_cours |
++---------------+----------+
+| debutant      |       11 |
+| intermediaire |        8 |
+| avance        |        6 |
++---------------+----------+
++-------------------+----------------+
+| formateur         | total_inscrits |
++-------------------+----------------+
+| Amine Benali      |            401 |
+| Karim Tazi        |            315 |
+| Omar Chraibi      |            255 |
+| Fatima Zahra      |            205 |
+| Nadia Berrada     |            185 |
+| Sara El Idrissi   |            150 |
+| Hassan Moutaoukil |            150 |
+| Youssef Alami     |            130 |
++-------------------+----------------+
++---------------+------------------+
+| formateur     | nb_cours_publies |
++---------------+------------------+
+| Amine Benali  |                3 |
+| Karim Tazi    |                3 |
+| Nadia Berrada |                3 |
+| Omar Chraibi  |                3 |
+| Fatima Zahra  |                3 |
++---------------+------------------+
