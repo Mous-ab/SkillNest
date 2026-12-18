@@ -14,7 +14,7 @@ CREATE TABLE categories (
 CREATE TABLE courses (
     id INT PRIMARY KEY AUTO_INCREMENT,
     titre VARCHAR(50) NOT NULL,
-    description TEXT NULL,
+    description VARCHAR(255) NOT NULL,
     formateur VARCHAR(50) NOT NULL,
     niveau ENUM('debutant', 'intermediaire', 'avance') NOT NULL,
     langue ENUM('fr','ar','en') NOT NULL DEFAULT 'fr',
